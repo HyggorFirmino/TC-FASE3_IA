@@ -105,3 +105,6 @@ Você visualizará todo o percurso LangGraph ser exibido no terminal e o arquivo
 | `datasets` | Carregamento dos datasets PubMedQA e MedQuAD |
 | `torch` / `bitsandbytes` | Backend de deep learning com quantização 4-bit |
 | `spacy` | Suporte NLP para anonimização em Português |
+
+
+Pasta complementar: https://drive.google.com/drive/folders/10RKbCJBV49XxioiRI4PcKwIv8CipxYDC?usp=drive_link
