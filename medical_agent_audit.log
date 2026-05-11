@@ -1,0 +1,4 @@
+2026-05-11 19:45:41,607 - MedicalAssistantGraph - INFO - [<module>] - Conectando ao Ollama com modelo: llama3.1:latest
+2026-05-11 19:45:42,466 - MedicalAssistantGraph - INFO - [<module>] - Ollama (llama3.1:latest) configurado e pronto.
+2026-05-11 19:45:55,296 - MedicalAssistantGraph - INFO - [<module>] - Conectando ao Ollama com modelo: llama3.1:latest
+2026-05-11 19:45:56,411 - MedicalAssistantGraph - INFO - [<module>] - Ollama (llama3.1:latest) configurado e pronto.
